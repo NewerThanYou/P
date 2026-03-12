@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<img id="IMG"></img>
+<h1 id="H1"></h1>
+<audio src="183547__zott820__long-juicy-fart1.mp3" id="AUDIO"></audio>
+<button onclick="Go()">Go</button>
+
+    <script>
+
+        let NUM = 0;
+        let NUM_OLD;
+
+        
+        
+
+        function Go()
+        {
+            
+            NUM = Math.floor(Math.random() * 5) + 1;
+
+            document.getElementById("H1").innerHTML = NUM;
+            document.getElementById("AUDIO").play();
+        
+        
+                         
+        
+        if (NUM === NUM_OLD) 
+        {
+            
+            RestartNUM();
+            return;
+        }
+        
+        if (NUM === 1) {
+            document.getElementById("IMG").src = "IMG-FOLDER/Screenshot 2026-03-12 163040.png";
+            NUM_OLD = NUM;
+        }
+        if (NUM === 2) {
+            document.getElementById("IMG").src = "IMG-FOLDER/IMG_1695.PNG";
+            NUM_OLD = NUM;
+        }
+        if (NUM === 3) {
+            document.getElementById("IMG").src = "IMG-FOLDER/IMG_1696.PNG";
+            NUM_OLD = NUM;
+        }
+        if (NUM === 4) {
+            document.getElementById("IMG").src = "IMG-FOLDER/IMG_1726.PNG";
+            NUM_OLD = NUM;
+        }
+        if (NUM === 5) {
+            document.getElementById("IMG").src = "IMG-FOLDER/IMG_1771.PNG";
+            NUM_OLD = NUM;
+        }
+
+        
+    }
+
+        function RestartNUM()
+        {
+            if (NUM === NUM_OLD) 
+            {
+                NUM = Math.floor(Math.random() * 5) + 1;            
+                Go();
+            }
+
+           
+        }
+
+    </script>
+</body>
+</html>
